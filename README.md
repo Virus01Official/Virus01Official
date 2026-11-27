@@ -1,4 +1,4 @@
-## Hi there 👋
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Virus01Official&custom_title=Lily%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=Virus01Official&custom_title=Lily%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github)
 
 A silly girl that makes games and sometimes other stuff
 
