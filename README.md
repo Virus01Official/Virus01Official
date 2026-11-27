@@ -3,6 +3,11 @@
 A silly girl that makes games and sometimes other stuff
 
 <img src="./trans.svg" width="180" />
+
+- 🔭 I’m currently working on Forgotten
+- 🌱 I’m currently learning C# and GDScript
+- 😄 Pronouns: she/her
+  
 <!--
 **Virus01Official/Virus01Official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
